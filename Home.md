@@ -1,4 +1,4 @@
-Mathjax:
+# Examen 1
 
-<script src='https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML'></script> 
+* Rafael Villarroel: https://github.com/rvf0068/programacion-lineal/blob/master/ex%C3%A1menes/Examen%201.ipynb 
 
