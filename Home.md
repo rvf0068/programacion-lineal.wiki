@@ -8,7 +8,8 @@
 * Abigail Mendoza: https://github.com/abigail0111/programaci-n_lineal/blob/master/EXAMEN.ipynb
 * Rodrigo Villeda: https://github.com/RODRIGOVILLEDA7/programacion__lineal/blob/master/Ejercicio%20Examen%201%20150319.ipynb
 * Ruben Zavala: https://github.com/RubenZavala123/programacion_lineal/blob/master/Algunas%20respuestas%20del%20Examen%201%20de%20Progrmaci%C3%B3n%20lineal.ipynb
-* Adriana Piña Yaspik: https://github.com/adriyaspik/programacion_lineal/blob/master/Examen%201%20Solucion%20.ipynb
+* Adriana Piña Yaspik: https://github.com/adriyaspik/programacion_lineal/blob/master/Untitled.ipynb
 * Verania Pérez: https://github.com/VeraniaP/Programacion-lineal/blob/master/Examen%20primer%20parcial.ipynb
 * Belen Torres: https://github.com/EtniBl/Programacion-Lineal/blob/master/bl's%20notebook.ipynb
 *Cruz Ortega Alonso: https://github.com/AdeAlonso/Programacion-lineal-1
+* Uriel Nolasco: https://github.com/argeanima/P.L./blob/master/Examen.ipynb
