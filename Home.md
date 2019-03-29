@@ -11,5 +11,5 @@
 * Adriana Piña Yaspik: https://github.com/adriyaspik/programacion_lineal/blob/master/Untitled.ipynb
 * Verania Pérez: https://github.com/VeraniaP/Programacion-lineal/blob/master/Examen%20primer%20parcial.ipynb
 * Belen Torres: https://github.com/EtniBl/Programacion-Lineal/blob/master/bl's%20notebook.ipynb
-*Cruz Ortega Alonso: https://github.com/AdeAlonso/Programacion-lineal-1
+*Cruz Ortega Alonso: https://github.com/AdeAlonso/Programacion-lineal-1/blob/master/Solucion-examen1.ipynb
 * Uriel Nolasco: https://github.com/argeanima/P.L./blob/master/Examen.ipynb
