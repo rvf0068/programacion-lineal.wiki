@@ -14,3 +14,4 @@
 * Cruz Ortega Alonso: https://github.com/AdeAlonso/Programacion-lineal-1/blob/master/Solucion-examen1.ipynb
 * Uriel Nolasco: https://github.com/argeanima/P.L./blob/master/Examen.ipynb
 * Hanna M. https://github.com/Hannabalde/Programacion_Lineal/blob/master/Examen%201%20Solucion.ipynb
+* Michelle M: https://github.com/zaesleli98/Programacion-Lineal/blob/master/Examen.ipynb
