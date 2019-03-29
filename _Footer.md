@@ -1,0 +1,1 @@
+* Nelly Mariela https://github.com/NellyMariela/Programacion-Lineal/blob/master/examen1.ipynb
