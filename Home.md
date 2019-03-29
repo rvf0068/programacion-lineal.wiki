@@ -5,4 +5,5 @@
 * Karen Lechuga: https://github.com/KarenGpe/ProgramacionLineal/blob/master/Ejercicio%20Examen%201%20150319.ipynb
 * Nelly Mariela: https://github.com/NellyMariela/Programacion-Lineal/blob/master/examen1.ipynb
 * Diego Montaño: https://cocalc.com/projects/ae142b2c-3a96-4f90-ab25-7ea0715fd876/files/2019-03-15-120806.ipynb
+* Abigail Mendoza: https://github.com/abigail0111/programaci-n_lineal/blob/master/EXAMEN.ipynb
       
