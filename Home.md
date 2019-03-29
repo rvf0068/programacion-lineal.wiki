@@ -16,3 +16,4 @@
 * Hanna M. https://github.com/Hannabalde/Programacion_Lineal/blob/master/Examen%201%20Solucion.ipynb
 * Michelle M: https://github.com/zaesleli98/Programacion-Lineal/blob/master/Examen.ipynb
 *Rosa Granados: https://github.com/RosaGranados/Programaci-n-lineal/blob/master/Examen%201.ipynb
+*Leslie Guadalupe Ortega Garcia: https://github.com/SnowDife/Progremacion_Lineal/blob/master/Examen%201%20Programacion%20Lineal%20.ipynb
