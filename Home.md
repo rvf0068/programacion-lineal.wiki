@@ -21,3 +21,4 @@
 * Marco: https://github.com/MarcSua/Programacion-Lineal-1/blob/master/Examen%201.ipynb
 * Victor Alonso https://github.com/VAlonsoVZ/Progamacion-Lineal-para-Principiantes-/blob/master/Examen%201victor.ipynb
 * Verania Hernández Orgaz: https://github.com/VeraniaHdez12/Programacion-Lineal/blob/master/Examen%201.ipynb
+* Susana Lizbeth Rodriguez:https://github.com/susi3003/Programaci-n-Lineal/blob/master/Examen1.ipynb
