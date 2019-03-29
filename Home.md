@@ -18,3 +18,4 @@
 * Rosa Granados: https://github.com/RosaGranados/Programaci-n-lineal/blob/master/Examen%201.ipynb
 * Leslie Guadalupe Ortega Garcia: https://github.com/SnowDife/Progremacion_Lineal/blob/master/Examen%201%20Programacion%20Lineal%20.ipynb
 * Guadalupe Escobedo: https://github.com/LupitaEP/programacion-lineal/blob/master/Examen1.ipynb
+*Victor Alonso https://github.com/VAlonsoVZ/Progamacion-Lineal-para-Principiantes-/blob/master/Examen%201victor.ipynb
