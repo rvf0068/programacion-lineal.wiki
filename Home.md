@@ -4,6 +4,7 @@
 * Rocío Villegas: https://github.com/YessiRocha/programacion-lineal/blob/master/Soluci%C3%B3n%20examen%201.ipynb
 * Karen Lechuga: https://github.com/KarenGpe/ProgramacionLineal/blob/master/Ejercicio%20Examen%201%20150319.ipynb
 * Nelly Mariela: https://github.com/NellyMariela/Programacion-Lineal/blob/master/examen1.ipynb
+* Maleni Omaña: https://github.com/MaleniOmana/Programacion-Lineal/blob/master/Ejercicios%20de%20Examen1.ipynb
 * Diego Montaño: https://cocalc.com/projects/ae142b2c-3a96-4f90-ab25-7ea0715fd876/files/2019-03-15-120806.ipynb
 * Abigail Mendoza: https://github.com/abigail0111/programaci-n_lineal/blob/master/EXAMEN.ipynb
 * Rodrigo Villeda: https://github.com/RODRIGOVILLEDA7/programacion__lineal/blob/master/Ejercicio%20Examen%201%20150319.ipynb
@@ -17,8 +18,3 @@
 * Michelle M: https://github.com/zaesleli98/Programacion-Lineal/blob/master/Examen.ipynb
 * Rosa Granados: https://github.com/RosaGranados/Programaci-n-lineal/blob/master/Examen%201.ipynb
 * Leslie Guadalupe Ortega Garcia: https://github.com/SnowDife/Progremacion_Lineal/blob/master/Examen%201%20Programacion%20Lineal%20.ipynb
-* Guadalupe Escobedo: https://github.com/LupitaEP/programacion-lineal/blob/master/Examen1.ipynb
-* Marco: https://github.com/MarcSua/Programacion-Lineal-1/blob/master/Examen%201.ipynb
-* Victor Alonso https://github.com/VAlonsoVZ/Progamacion-Lineal-para-Principiantes-/blob/master/Examen%201victor.ipynb
-* Verania Hernández Orgaz: https://github.com/VeraniaHdez12/Programacion-Lineal/blob/master/Examen%201.ipynb
-* Susana Lizbeth Rodriguez:https://github.com/susi3003/Programaci-n-Lineal/blob/master/Examen1.ipynb
