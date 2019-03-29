@@ -20,5 +20,5 @@
 * Karyme Rivero: https://github.com/RSanchezK28/Programaci-n-lineal-/blob/master/Examen%201.ipynb
 * Susana L. Rodriguez:https://github.com/susi3003/Programaci-n-Lineal/blob/master/Examen1.ipynb
 * cuevas padua nataly giselle https://github.com/nataly26/Programacion-Lineal/blob/master/Examen%201.ipynb
-* el saul galvan: https://github.com/saulgalvan1234/programacion-lineal/blob/master/examen%20primer%20parcial.ipynb
+* El saul galvan: https://github.com/saulgalvan1234/programacion-lineal/blob/master/examen%20primer%20parcial.ipynb
 * Verania Hernández Orgaz: https://github.com/VeraniaHdez12/Programacion-Lineal/blob/master/Examen%201.ipynb
