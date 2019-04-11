@@ -5,3 +5,5 @@
 
 (if (not termux-p)
       (display-battery-mode))
+
+https://github.com/jakevdp/PythonDataScienceHandbook
